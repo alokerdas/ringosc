@@ -1,0 +1,271 @@
+magic
+tech sky130A
+timestamp 1786343856
+<< nwell >>
+rect -1783 2254 -1697 3212
+rect 90 2975 120 3136
+<< pwell >>
+rect 972 2268 1019 2287
+<< poly >>
+rect -979 2923 -939 2924
+rect -995 2906 -939 2923
+rect -979 2905 -939 2906
+<< metal1 >>
+rect -1985 3505 1036 3555
+rect -1879 3333 -1794 3352
+rect -1719 3334 -1634 3353
+rect -1561 3337 -1471 3358
+rect -1396 3341 -1310 3358
+rect -1236 3340 -1138 3355
+rect -1064 3337 -984 3353
+rect -909 3335 -829 3354
+rect -755 3337 -672 3351
+rect -599 3333 -497 3351
+rect -423 3335 -332 3351
+rect -257 3334 -174 3353
+rect -99 3335 1 3351
+rect 75 3334 161 3352
+rect 235 3334 316 3353
+rect 390 3336 471 3353
+rect 546 3335 631 3352
+rect 705 3335 792 3353
+rect 867 3336 931 3353
+rect 733 3280 764 3284
+rect -1987 3241 1037 3280
+rect 733 3235 764 3241
+rect -2055 2254 -2007 3212
+rect -1955 3022 -1934 3111
+rect -1958 2859 -1937 2948
+rect -1957 2689 -1937 2786
+rect -1955 2517 -1936 2615
+rect -1954 2360 -1936 2444
+rect -1783 2254 -1697 3212
+rect -1473 2254 -1387 3220
+rect -1163 2254 -1077 3219
+rect -979 2905 -939 2924
+rect -853 2805 -805 3219
+rect -791 3092 72 3141
+rect -116 2918 -34 2940
+rect -791 2821 72 2870
+rect -853 2253 -767 2805
+rect -543 2253 -457 2805
+rect -405 2655 -387 2793
+rect -233 2253 -147 2805
+rect 77 2253 163 2805
+rect 387 2253 473 3220
+rect 696 3167 745 3220
+rect 697 2254 783 3167
+rect 938 2980 955 3060
+rect 938 2826 955 2906
+rect 937 2671 954 2751
+rect 937 2515 955 2597
+rect 938 2361 954 2441
+rect 1007 2287 1055 3167
+rect 972 2268 1055 2287
+rect 1007 2254 1055 2268
+<< metal2 >>
+rect -2024 3331 -1952 3352
+rect -2024 2287 -2007 3331
+rect -1955 3159 -1937 3198
+rect -1955 3145 60 3159
+rect -777 2954 -613 2973
+rect 41 2955 59 3145
+rect -979 2923 -939 2924
+rect -1570 2922 -939 2923
+rect -1577 2906 -939 2922
+rect -1577 2871 -1559 2906
+rect -1610 2469 -1593 2608
+rect -1329 2603 -1315 2906
+rect -979 2905 -939 2906
+rect -1266 2864 -973 2883
+rect -1329 2585 -1283 2603
+rect -1266 2469 -1250 2864
+rect -953 2815 -939 2905
+rect -953 2799 -695 2815
+rect -921 2602 -907 2799
+rect -710 2759 -695 2799
+rect -627 2790 -613 2954
+rect 226 2888 241 2890
+rect 226 2870 301 2888
+rect -646 2774 -43 2790
+rect -710 2745 -420 2759
+rect -957 2595 -907 2602
+rect -957 2585 -908 2595
+rect -1610 2455 -595 2469
+rect -2024 2266 -1934 2287
+rect -613 2265 -595 2455
+rect -337 2268 -320 2774
+rect 226 2753 241 2870
+rect -305 2739 241 2753
+rect 1005 2287 1022 3352
+rect 972 2268 1022 2287
+rect 1005 2267 1022 2268
+use sky130_fd_sc_hd__mux4_1  x1 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1784269068
+transform 0 -1 -1449 1 0 2254
+box -19 -24 985 296
+use sky130_fd_sc_hd__dlxtp_1  x2 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1784269068
+transform 0 1 -171 -1 0 2805
+box -19 -24 571 296
+use sky130_fd_sc_hd__clkinv_1  x3 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1784269068
+transform 0 -1 1031 1 0 2409
+box -19 -24 157 296
+use sky130_fd_sc_hd__mux4_1  x4
+timestamp 1784269068
+transform 0 1 449 -1 0 3220
+box -19 -24 985 296
+use sky130_fd_sc_hd__mux4_1  x5
+timestamp 1784269068
+transform 0 1 -1411 -1 0 3220
+box -19 -24 985 296
+use sky130_fd_sc_hd__mux4_1  x6
+timestamp 1784269068
+transform 0 -1 411 1 0 2253
+box -19 -24 985 296
+use sky130_fd_sc_hd__mux4_1  x7
+timestamp 1784269068
+transform 0 -1 -829 -1 0 3219
+box -19 -24 985 296
+use sky130_fd_sc_hd__dlxtp_1  x8
+timestamp 1784269068
+transform 0 1 -791 -1 0 2805
+box -19 -24 571 296
+use sky130_fd_sc_hd__dlxtp_1  x9
+timestamp 1784269068
+transform 1 0 -791 0 1 2844
+box -19 -24 571 296
+use sky130_fd_sc_hd__dlxtp_1  x10
+timestamp 1784269068
+transform 0 -1 -209 1 0 2253
+box -19 -24 571 296
+use sky130_fd_sc_hd__clkinv_1  x11
+timestamp 1784269068
+transform 1 0 -529 0 1 3257
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x12
+timestamp 1784269068
+transform 0 -1 1031 1 0 2254
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x13
+timestamp 1784269068
+transform 1 0 -861 0 1 3260
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x14
+timestamp 1784269068
+transform 1 0 -31 0 1 3257
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x15
+timestamp 1784269068
+transform 1 0 -705 0 1 3255
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x16
+timestamp 1784269068
+transform 1 0 -1342 0 1 3263
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x17
+timestamp 1784269068
+transform 0 1 -2031 -1 0 3212
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x18
+timestamp 1784269068
+transform 1 0 -1171 0 1 3259
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x19
+timestamp 1784269068
+transform 0 1 -2031 -1 0 2549
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x20
+timestamp 1784269068
+transform 0 1 -2031 -1 0 3052
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x21
+timestamp 1784269068
+transform 0 -1 1031 1 0 2564
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x22
+timestamp 1784269068
+transform 1 0 599 0 1 3258
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x23
+timestamp 1784269068
+transform 0 1 -2031 -1 0 2891
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x24
+timestamp 1784269068
+transform 0 1 -2031 -1 0 2392
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x25
+timestamp 1784269068
+transform 0 1 -2031 -1 0 2721
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x26
+timestamp 1784269068
+transform 1 0 -363 0 1 3257
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x27
+timestamp 1784269068
+transform 1 0 -1985 0 1 3256
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x28
+timestamp 1784269068
+transform 1 0 -66 0 1 2845
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x29
+timestamp 1784269068
+transform 1 0 -1825 0 1 3258
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x30
+timestamp 1784269068
+transform 0 -1 1031 1 0 3029
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x31
+timestamp 1784269068
+transform 1 0 -1503 0 1 3264
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x32
+timestamp 1784269068
+transform 1 0 899 0 1 3259
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x33
+timestamp 1784269068
+transform 1 0 -1016 0 1 3259
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x34
+timestamp 1784269068
+transform 1 0 -221 0 1 2844
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x35
+timestamp 1784269068
+transform 1 0 761 0 1 3259
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x36
+timestamp 1784269068
+transform 1 0 -205 0 1 3259
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x37
+timestamp 1784269068
+transform 0 -1 1031 1 0 2719
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x38
+timestamp 1784269068
+transform 1 0 439 0 1 3258
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x39
+timestamp 1784269068
+transform 1 0 284 0 1 3258
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x40
+timestamp 1784269068
+transform 1 0 -1667 0 1 3260
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x41
+timestamp 1784269068
+transform 0 -1 1031 1 0 2874
+box -19 -24 157 296
+use sky130_fd_sc_hd__clkinv_1  x42
+timestamp 1784269068
+transform 1 0 129 0 1 3258
+box -19 -24 157 296
+<< end >>
